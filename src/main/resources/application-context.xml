@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="xmlJdbcConnection"
+          class="com.uyentran.learning.spring.springin5steps.xml.XmlJdbcConnection">
+    </bean>
+
+    <bean id="xmlPersonDao"
+          class="com.uyentran.learning.spring.springin5steps.xml.XmlPersonDao">
+        <property
+                name="xmlJdbcConnection" ref="xmlJdbcConnection">
+        </property>
+    </bean>
+
+</beans>
+
+
